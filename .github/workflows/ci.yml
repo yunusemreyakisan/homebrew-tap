@@ -27,6 +27,9 @@ jobs:
       - name: Audit formula
         run: brew audit --strict yunusemreyakisan/tap/garbageman
 
+      - name: Audit cask
+        run: brew audit --cask --strict yunusemreyakisan/tap/cekmece
+
       - name: Install formula
         run: brew install yunusemreyakisan/tap/garbageman
 
