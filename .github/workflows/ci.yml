@@ -24,6 +24,9 @@ jobs:
       - name: Tap local repository
         run: brew tap yunusemreyakisan/tap "$GITHUB_WORKSPACE"
 
+      - name: Trust tap
+        run: brew trust yunusemreyakisan/tap
+
       - name: Audit formula
         run: brew audit --strict yunusemreyakisan/tap/garbageman
 
