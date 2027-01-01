@@ -1,6 +1,6 @@
 cask "claudematic" do
-  version "1.2"
-  sha256 "8d5c34839500c8df9e560f679fb14be7ac39f379bb21709255270010765b150a"
+  version "1.3"
+  sha256 "aa4c345da3cb8a8c9734fa63923c0031fb62e9c16db8f0318ad965ee445e8ed9"
 
   url "https://github.com/yunusemreyakisan/claudematic/releases/download/v#{version}/Claudematic.zip"
   name "Claudematic"
