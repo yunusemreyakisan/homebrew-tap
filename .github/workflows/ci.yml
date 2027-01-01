@@ -30,11 +30,27 @@ jobs:
       - name: Audit formula
         run: brew audit --strict yunusemreyakisan/tap/garbageman
 
-      - name: Audit cask
-        run: brew audit --cask --strict yunusemreyakisan/tap/cekmece
-
       - name: Install formula
         run: brew install yunusemreyakisan/tap/garbageman
 
       - name: Test formula
         run: brew test yunusemreyakisan/tap/garbageman
+
+  cask:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: 1
+
+    steps:
+      - name: Check out tap
+        uses: actions/checkout@v5
+
+      - name: Tap local repository
+        run: brew tap yunusemreyakisan/tap "$GITHUB_WORKSPACE"
+
+      - name: Trust tap
+        run: brew trust yunusemreyakisan/tap
+
+      - name: Audit cask
+        run: brew audit --cask --strict --online yunusemreyakisan/tap/cekmece
