@@ -1,6 +1,6 @@
 # homebrew-tap
 
-Homebrew tap for `garbageman` and [Çekmece](https://github.com/yunusemreyakisan/cekmece).
+Homebrew tap for `garbageman`, [Çekmece](https://github.com/yunusemreyakisan/cekmece) and [Claudematic](https://github.com/yunusemreyakisan/claudematic).
 
 ## Install
 
@@ -23,9 +23,17 @@ Requires macOS 27 on Apple silicon.
 brew install --cask yunusemreyakisan/tap/cekmece
 ```
 
+### Claudematic
+
+Requires macOS 14 or later and [Claude Code](https://code.claude.com/docs/en/setup).
+
+```bash
+brew install --cask yunusemreyakisan/tap/claudematic
+```
+
 ## Maintenance
 
 - `Formula/garbageman.rb` follows the latest published binary release from `yunusemreyakisan/garbageman`.
-- `Casks/cekmece.rb` follows the latest release from `yunusemreyakisan/cekmece`.
+- `Casks/cekmece.rb` and `Casks/claudematic.rb` follow the latest releases of their repositories.
 - Homebrew installs are binary-only; the tap does not build `garbageman` from source.
 - Pushes and pull requests run formula validation on GitHub Actions.

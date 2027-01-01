@@ -52,5 +52,5 @@ jobs:
       - name: Trust tap
         run: brew trust yunusemreyakisan/tap
 
-      - name: Audit cask
-        run: brew audit --cask --strict --online yunusemreyakisan/tap/cekmece
+      - name: Audit casks
+        run: brew audit --cask --strict --online yunusemreyakisan/tap/cekmece yunusemreyakisan/tap/claudematic
