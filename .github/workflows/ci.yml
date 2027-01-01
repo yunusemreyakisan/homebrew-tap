@@ -41,6 +41,8 @@ jobs:
     timeout-minutes: 30
     env:
       HOMEBREW_NO_AUTO_UPDATE: 1
+      # Unauthenticated requests share a low limit with other runners.
+      HOMEBREW_GITHUB_API_TOKEN: ${{ github.token }}
 
     steps:
       - name: Check out tap
